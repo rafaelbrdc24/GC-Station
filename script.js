@@ -57,7 +57,9 @@ document.addEventListener('DOMContentLoaded', function() {
                         window.open('https://drive.usercontent.google.com/download?id=1ou3om1gxbgIVpyiSw6gCfXqWaYTNVdoc&export=download&authuser=0&confirm=t&uuid=1a3ce92e-084f-40ff-9fe0-564ca5d99993&at=AKSUxGOAmqqxxDJ4DskHNz2jGD5M%3A1761372970165', '_blank');
                         showNotification('Iniciando download do GC Station...', 'success');
                     } else if (btnId === 'roms-download') {
-                        showDownloadModal('ROMs Collection', 'https://exemplo.com/roms.zip');
+                        // Redireciona diretamente para o download das ROMs
+                        window.open('https://drive.usercontent.google.com/download?id=1iczpjc8KVKVH3yvFcT3Dw-Mhm5Yd-VAH&export=download&authuser=0&confirm=t&uuid=ce6c715f-c7aa-4920-af1a-79be8df5172c&at=AKSUxGNDXIUUoFA-4PTTp1NG1qHB%3A1761377384810', '_blank');
+                        showNotification('Iniciando download das ROMs...', 'success');
                     }
                     
                     // Remove loading
