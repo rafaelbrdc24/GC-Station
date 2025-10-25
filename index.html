@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Center Station</title>
+    <link rel="icon" type="image/x-icon" href="assets/icon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Game Center Station Logo" class="logo-img">
+                <h1 class="logo-text">Game Center Station</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active" data-section="inicio">Início</a></li>
+                    <li><a href="#download" class="nav-link" data-section="download">Download</a></li>
+                    <li><a href="#tutorial" class="nav-link" data-section="tutorial">Tutorial</a></li>
+                    <li><a href="#updates" class="nav-link" data-section="updates">Updates</a></li>
+                    <li><a href="#sobre" class="nav-link" data-section="sobre">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="inicio" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h2 class="hero-title">Bem-vindo ao Game Center Station</h2>
+                        <p class="hero-description">
+                            A central definitiva para todos os seus jogos retrô! O Game Center Station é uma plataforma 
+                            completa que utiliza o RetroBat para oferecer acesso a uma vasta biblioteca de jogos 
+                            clássicos de consoles como Super Nintendo, Game Boy, PlayStation 1, PlayStation 2 e muito mais.
+                        </p>
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">🎮</div>
+                                <h3>Multi-Console</h3>
+                                <p>Suporte para Super Nintendo, Game Boy, PS1, PS2 e muitos outros</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">⚡</div>
+                                <h3>RetroBat</h3>
+                                <p>Powered by RetroBat para máxima compatibilidade e performance</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🎯</div>
+                                <h3>Interface Intuitiva</h3>
+                                <p>Navegação fácil e organizada para todos os seus jogos</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600&h=400&fit=crop" alt="Retro Gaming Setup" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Section -->
+        <section id="download" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Downloads</h2>
+                    <p class="section-subtitle">Baixe o Game Center Station e comece sua jornada retrô</p>
+                </div>
+                <div class="download-grid">
+                    <div class="download-card">
+                        <div class="download-icon">💾</div>
+                        <h3>GC Station</h3>
+                        <p>Baixe a versão mais recente do Game Center Station</p>
+                        <a href="https://drive.usercontent.google.com/download?id=1ou3om1gxbgIVpyiSw6gCfXqWaYTNVdoc&export=download&authuser=0&confirm=t&uuid=1a3ce92e-084f-40ff-9fe0-564ca5d99993&at=AKSUxGOAmqqxxDJ4DskHNz2jGD5M%3A1761372970165" class="download-btn primary-btn" id="gc-station-download" target="_blank">
+                            <span class="btn-text">Download GC Station</span>
+                            <span class="btn-icon">⬇️</span>
+                        </a>
+                        <div class="download-info">
+                            <span class="version">Versão: 1.0.0</span>
+                            <span class="size">Tamanho: ~7GB</span>
+                        </div>
+                    </div>
+                    <div class="download-card">
+                        <div class="download-icon">🎮</div>
+                        <h3>ROMs Collection</h3>
+                        <p>Coleção completa de ROMs para todos os consoles suportados</p>
+                        <a href="#" class="download-btn secondary-btn" id="roms-download">
+                            <span class="btn-text">Download ROMs</span>
+                            <span class="btn-icon">📦</span>
+                        </a>
+                        <div class="download-info">
+                            <span class="version">Coleção Completa</span>
+                            <span class="size">Tamanho: ~2GB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="download-note">
+                    <p><strong>Nota:</strong> O download do GC Station está disponível! O link das ROMs será configurado em breve.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tutorial Section -->
+        <section id="tutorial" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tutorial de Instalação</h2>
+                    <p class="section-subtitle">Siga este guia passo a passo para configurar o Game Center Station</p>
+                </div>
+                
+                <div class="tutorial-steps">
+                    <!-- Passo 1 -->
+                    <div class="tutorial-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>📦 Extrair Arquivos do RetroBat</h3>
+                            <p>Com os arquivos <strong>RetroBat.zip</strong> extraídos, você terá acesso a todos os componentes necessários para executar o Game Center Station.</p>
+                            <div class="tutorial-image">
+                                <img src="assets/tutorial/tutorial1.bmp" alt="Tutorial 1 - Extraindo RetroBat" class="step-img">
+                            </div>
+                            <div class="step-tip">
+                                <span class="tip-icon">💡</span>
+                                <span class="tip-text">Certifique-se de extrair em uma pasta de fácil acesso</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Passo 2 -->
+                    <div class="tutorial-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>🎮 Extrair ROMs na Pasta Raiz</h3>
+                            <p>Depois extraia os arquivos <strong>roms.zip</strong> dentro da mesma pasta raiz, mantendo a estrutura de pastas organizada conforme mostrado na imagem.</p>
+                            <div class="tutorial-image">
+                                <img src="assets/tutorial/tutorial2.bmp" alt="Tutorial 2 - Extraindo ROMs" class="step-img">
+                            </div>
+                            <div class="step-tip">
+                                <span class="tip-icon">⚠️</span>
+                                <span class="tip-text">Mantenha a estrutura de pastas para compatibilidade</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Passo 3 -->
+                    <div class="tutorial-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>🚀 Executar o RetroBat</h3>
+                            <p>Por fim, abra o <strong>retrobat.exe</strong> para iniciar o Game Center Station e começar sua jornada retrô!</p>
+                            <div class="step-tip">
+                                <span class="tip-icon">🎯</span>
+                                <span class="tip-text">Execute como administrador se necessário</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Passo 4 -->
+                    <div class="tutorial-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>🎮 Acessar o Menu Principal</h3>
+                            <p>Agora aperte <strong>ENTER</strong> ou o <strong>START</strong> do seu controle para acessar o menu principal do Game Center Station.</p>
+                            <div class="tutorial-image">
+                                <img src="assets/tutorial/tutorial4.bmp" alt="Tutorial 4 - Menu Principal" class="step-img">
+                            </div>
+                            <div class="step-tip">
+                                <span class="tip-icon">🎮</span>
+                                <span class="tip-text">Suporte completo para controles USB e Bluetooth</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Passo 5 -->
+                    <div class="tutorial-step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>⚙️ Configurar Ajustes de Jogo</h3>
+                            <p>Siga as informações da imagem para ajustar as configurações de jogo conforme suas preferências e hardware disponível.</p>
+                            <div class="tutorial-image">
+                                <img src="assets/tutorial/tutorial5.bmp" alt="Tutorial 5 - Configurações" class="step-img">
+                            </div>
+                            <div class="step-tip">
+                                <span class="tip-icon">⚡</span>
+                                <span class="tip-text">Ajuste a resolução conforme sua tela</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Passo 6 -->
+                    <div class="tutorial-step">
+                        <div class="step-number">6</div>
+                        <div class="step-content">
+                            <h3>🔄 Atualizar Lista de Jogos</h3>
+                            <p>Por fim, atualize a lista de jogos para garantir que sincronize com todos os jogos que você baixou e esteja pronto para jogar!</p>
+                            <div class="tutorial-image">
+                                <img src="assets/tutorial/tutorial6.bmp" alt="Tutorial 6 - Atualizando Lista" class="step-img">
+                            </div>
+                            <div class="step-tip">
+                                <span class="tip-icon">✅</span>
+                                <span class="tip-text">Processo automático de detecção de ROMs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resumo Final -->
+                <div class="tutorial-summary">
+                    <h3>🎉 Parabéns! Você está pronto para jogar!</h3>
+                    <p>Agora você tem o Game Center Station configurado e funcionando perfeitamente. Aproveite todos os seus jogos retrô favoritos!</p>
+                    <div class="summary-features">
+                        <div class="summary-item">
+                            <span class="summary-icon">🎮</span>
+                            <span class="summary-text">Multi-console</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-icon">🎯</span>
+                            <span class="summary-text">Fácil configuração</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-icon">⚡</span>
+                            <span class="summary-text">Performance otimizada</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-icon">🔄</span>
+                            <span class="summary-text">Atualizações automáticas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Updates Section -->
+        <section id="updates" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Updates</h2>
+                    <p class="section-subtitle">Acompanhe as últimas novidades e melhorias</p>
+                </div>
+                <div class="updates-timeline">
+                    <div class="update-item">
+                        <div class="update-date">
+                            <span class="date">24 Out 2025</span>
+                        </div>
+                        <div class="update-content">
+                            <h3>Lançamento Inicial v1.0.0</h3>
+                            <ul class="update-features">
+                                <li>✅ Interface completa do Game Center Station</li>
+                                <li>✅ Suporte para Super Nintendo</li>
+                                <li>✅ Suporte para Game Boy (Color/Advance)</li>
+                                <li>✅ Suporte para PlayStation 1</li>
+                                <li>✅ Suporte para PlayStation 2</li>
+                                <li>✅ Integração com RetroBat</li>
+                                <li>✅ Sistema de navegação intuitivo</li>
+                                <li>✅ Interface responsiva</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="update-item">
+                        <div class="update-date">
+                            <span class="date">Em Breve</span>
+                        </div>
+                        <div class="update-content">
+                            <h3>Próximas Atualizações</h3>
+                            <ul class="update-features">
+                                <li>🔄 Suporte para Nintendo 64</li>
+                                <li>🔄 Suporte para Sega Genesis</li>
+                                <li>🔄 Sistema de favoritos</li>
+                                <li>🔄 Modo multiplayer online</li>
+                                <li>🔄 Temas personalizáveis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Section -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sobre o Game Center Station</h2>
+                    <p class="section-subtitle">Conheça mais sobre nossa plataforma de jogos retrô</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Nossa Missão</h3>
+                        <p>
+                            O Game Center Station nasceu da paixão por jogos retrô e da necessidade de ter uma 
+                            plataforma centralizada e fácil de usar para reviver as melhores experiências de 
+                            gaming dos anos 80, 90 e 2000.
+                        </p>
+                        
+                        <h3>Desenvolvido por Rafael Barros</h3>
+                        <p>
+                            Este projeto foi criado e desenvolvido por <strong>Rafael Barros</strong>, um entusiasta 
+                            da tecnologia e dos jogos retrô. Com dedicação e paixão, Rafael trouxe à vida uma 
+                            plataforma que une a nostalgia dos jogos clássicos com a modernidade da tecnologia atual.
+                        </p>
+                        
+                        <h3>O que é o Game Center Station?</h3>
+                        <p>
+                            É uma estação de jogos completa que utiliza o poder do RetroBat para oferecer 
+                            uma experiência de gaming retrô incomparável. Nossa plataforma suporta uma 
+                            ampla gama de consoles clássicos, desde o Super Nintendo até o PlayStation 2.
+                        </p>
+
+                        <h3>Recursos Principais</h3>
+                        <ul class="features-list">
+                            <li><strong>Multi-Console:</strong> Suporte para diversos sistemas retrô</li>
+                            <li><strong>RetroBat Integration:</strong> Máxima compatibilidade e performance</li>
+                            <li><strong>Interface Intuitiva:</strong> Fácil navegação e organização</li>
+                            <li><strong>Atualizações Regulares:</strong> Melhorias constantes e novos recursos</li>
+                            <li><strong>Comunidade:</strong> Suporte e compartilhamento com outros gamers</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=500&h=400&fit=crop" alt="Retro Gaming" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo.png" alt="Game Center Station" class="footer-logo-img">
+                    <span class="footer-text">Game Center Station</span>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2025 Game Center Station. Todos os direitos reservados.</p>
+                    <p>Desenvolvido por <strong>Rafael Barros</strong> | Powered by RetroBat</p>
+                    <p>Feito com ❤️ para a comunidade gamer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
