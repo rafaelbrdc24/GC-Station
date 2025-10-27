@@ -11,8 +11,8 @@ GC Station/
 ├── script.js           # JavaScript interativo
 ├── assets/             # Pasta de recursos
 │   ├── icon.svg        # Ícone SVG do site
-│   ├── logo.png        # Logo do GC Station (você precisa adicionar)
-│   └── icon.ico         # Favicon (você precisa converter do SVG)
+│   ├── logo.png        # Logo do GC Station
+│   └── icon.ico         # Favicon
 └── README.md           # Este arquivo
 ```
 
@@ -135,3 +135,4 @@ Para dúvidas ou sugestões sobre o site, entre em contato através dos canais o
 ---
 
 **Game Center Station** - Powered by RetroBat | Lançado em 24/10/2025 | Feito com ❤️ para a comunidade gamer
+
